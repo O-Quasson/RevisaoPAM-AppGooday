@@ -22,7 +22,7 @@ export default AcessarScreen = ({navigation}) => {
 
                 <View style={style.espaco}>
                     <Text>Senha</Text>
-                    <TextInput style={[style.inputs]} placeholder='Digite seu email' textContentType='password'/>
+                    <TextInput style={[style.inputs]} placeholder='Digite sua senha' textContentType='password'/>
                     {/* <Image source={require('../imagens/Google.png')} style={style.icon}/> */}
                 </View>
                 
@@ -121,3 +121,4 @@ const style = StyleSheet.create({
     },
 
 });
+
